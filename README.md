@@ -28,101 +28,47 @@ The skill provides reference information and guidance for:
 
 The skill includes general cultivation references and specialized information covering 19 taxonomic or ecological groups.
 
+---
+
 ## Installation
 
-This resource is designed for use with [Claude](https://claude.ai/) and Claude Code.
+This resource can be installed in **Claude** (the web application) or **Claude Code**.
 
-**No programming experience is required to use the skill in Claude's web application.**
+No programming experience is required to use the skill in Claude's web application.
 
 ### Option 1. Install in Claude (web application)
 
 **Recommended for most users.**
 
-#### Download the skill
+1. Open the [Releases page](https://github.com/MSA-Education/fungal-isolation-and-culturing-claude-skill/releases).
+2. Select the latest release.
+3. Under **Assets**, download `fungal-isolation-and-culturing.zip`.
+4. Open [Claude](https://claude.ai/) and sign in.
+5. Navigate to **Customize → Skills**.
+6. Select the option to upload a custom skill.
+7. Upload the downloaded ZIP file.
+8. Confirm that the skill has been installed and enabled.
 
-1. At the top of this GitHub repository, click the green **Code** button.
-2. Select **Download ZIP**.
-3. Locate the downloaded file, usually named `fungal-isolation-and-culturing-claude-skill.zip`.
-4. Extract the ZIP file to a folder on your computer.
+**That's it!** You can now ask Claude questions about fungal isolation, cultivation, and preservation.
 
-The extracted folder will contain:
+The ZIP contains the skill definition (`SKILL.md`) and all supporting reference materials. You do not need to extract or modify the files before uploading them.
 
-```text
-fungal-isolation-and-culturing-claude-skill/
-├── README.md
-├── CITATION.cff
-├── LICENSE.md
-├── SKILL.md
-└── references/
-    ├── isolation-protocols.md
-    ├── marine-water-column-supplement.md
-    ├── media-recipes.md
-    ├── preservation-storage.md
-    └── taxon-specific/
-        └── [19 additional reference files]
-```
+**Note:** The location of custom skill settings may vary depending on your Claude interface and subscription. Some interfaces manage skills through a Plugins menu.
 
-#### Prepare the skill for installation
-
-Claude needs the skill definition (`SKILL.md`) and its supporting reference files.
-
-1. Create a new folder named `fungal-isolation-and-culturing`.
-2. Copy `SKILL.md` and the entire `references` folder into it.
-3. Compress the new folder into a ZIP file named `fungal-isolation-and-culturing.zip`.
-
-Your ZIP should contain:
-
-```text
-fungal-isolation-and-culturing/
-├── SKILL.md
-└── references/
-    ├── isolation-protocols.md
-    ├── marine-water-column-supplement.md
-    ├── media-recipes.md
-    ├── preservation-storage.md
-    └── taxon-specific/
-        └── [19 additional reference files]
-```
-
-**Important:** Keep the entire `references` directory and its subdirectories intact. The skill relies on these files to provide specialized information.
-
-The README, citation file, and license do not need to be included in the installation ZIP.
-
-#### Upload the skill to Claude
-
-1. Open [Claude](https://claude.ai/) and sign in.
-2. Open **Customize → Skills**, or the equivalent skill-management interface available in your account.
-3. Select the option to upload a custom skill.
-4. Upload `fungal-isolation-and-culturing.zip`.
-5. Follow Claude's prompts to complete installation.
-
-Depending on your Claude interface, custom skills may instead be managed through **Plugins → Add → Upload plugin**. Plugin packaging requirements may differ from those for standalone skills.
-
-Custom skill availability depends on your Claude plan and account settings.
-
-For current installation instructions, see [Anthropic's guide to using skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
+For current instructions, consult [Anthropic's guide to using skills in Claude](https://support.claude.com/en/articles/12512180-use-skills-in-claude).
 
 ### Option 2. Install in Claude Code
 
-Claude Code users can install the skill in their personal skills directory.
+Users of Claude Code can install the skill locally.
 
-#### Download and extract the repository
-
-Download the repository ZIP using the instructions above and extract it.
-
-#### Install the skill
-
-1. Locate your Claude Code skills directory:
+1. Open the [Releases page](https://github.com/MSA-Education/fungal-isolation-and-culturing-claude-skill/releases).
+2. Download `fungal-isolation-and-culturing.zip` from the latest release.
+3. Extract the ZIP file.
+4. Place the extracted skill folder in your personal Claude Code skills directory:
 
    `~/.claude/skills/`
 
-2. Create a folder inside that directory named:
-
-   `fungal-isolation-and-culturing`
-
-3. Copy `SKILL.md` and the entire `references` directory into the new folder.
-
-Your installation should look like this:
+The resulting directory should look like this:
 
 ```text
 ~/.claude/
@@ -138,9 +84,9 @@ Your installation should look like this:
                 └── [19 additional reference files]
 ```
 
-4. Start a new Claude Code session.
+If the downloaded ZIP extracts directly into `SKILL.md` and `references/`, create the `fungal-isolation-and-culturing` folder yourself and place both inside it.
 
-Claude Code should discover the skill automatically when questions about fungal isolation, cultivation, or preservation arise.
+Start a new Claude Code session. The skill should be available automatically when relevant questions arise.
 
 You can also invoke it explicitly using:
 
@@ -148,11 +94,13 @@ You can also invoke it explicitly using:
 
 For additional information, see [Anthropic's Claude Code skills documentation](https://code.claude.com/docs/en/skills).
 
+---
+
 ## Using the skill
 
 Once installed, ask Claude questions about fungal isolation, cultivation, or preservation.
 
-The skill is designed to activate when relevant questions arise. You do not need to mention the skill by name each time.
+The skill is designed to activate when relevant questions arise. You do not need to mention it by name each time.
 
 ### Example questions
 
@@ -182,7 +130,9 @@ The skill is designed to activate when relevant questions arise. You do not need
 
 Claude can consult the skill's reference materials when responding to these questions.
 
-Users can also ask Claude to identify which reference files informed its recommendations.
+You can also ask Claude to identify which reference files informed its recommendations.
+
+---
 
 ## Reference materials
 
@@ -205,7 +155,9 @@ The reference materials are organized into general methodological guides and tax
 
 The `references/taxon-specific/` directory contains 19 guides covering fungal groups and ecological associations, including aquatic fungi, arbuscular mycorrhizal fungi, endophytes, extremophiles, macrofungi, yeasts, lichens, and others.
 
-These files are automatically available to Claude through the skill.
+These files are available to Claude through the installed skill.
+
+---
 
 ## Important limitations
 
@@ -217,6 +169,8 @@ Users should independently verify protocols, reagent concentrations, cultivation
 
 The skill does not replace laboratory training, biosafety review, or professional judgment.
 
+---
+
 ## Authorship and citation
 
 **Original creator:** Geoffrey Zahn  
@@ -227,9 +181,11 @@ This educational resource is distributed through the MSA Education GitHub organi
 
 The original creator retains authorship. The MSA Education Committee maintains the repository and coordinates publication and updates.
 
-The resource is intended to be archived through Zenodo, which will provide a permanent DOI and recommended citation.
+The resource will be archived through [Zenodo](https://zenodo.org/), which provides a permanent DOI and recommended citation.
 
 Until a DOI is available, please credit the original creator and link to this repository when using or adapting the resource.
+
+---
 
 ## License
 
@@ -239,7 +195,9 @@ Users may share and adapt the original material with appropriate attribution.
 
 The original creator retains copyright.
 
-[View the CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/)
+[View the CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/).
+
+---
 
 ## Maintenance and contributions
 
