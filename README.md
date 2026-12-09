@@ -1,6 +1,4 @@
-# Fungal Isolation and Culturing
-
-### An AI-assisted reference for fungal isolation, cultivation, and preservation
+# Fungal Isolation and Culturing: An AI-Assisted Reference for Claude
 
 **Mycological Society of America | Education Committee**
 
