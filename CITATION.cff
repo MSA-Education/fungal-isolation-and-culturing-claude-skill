@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+
+message: "Please cite the original author(s) when using this educational resource."
+
+# RESOURCE INFORMATION
+title: "Introduction to Fungal Diversity"
+type: dataset
+
+abstract: >-
+  An educational resource developed for teaching fungal
+  diversity, biology, and ecology. Distributed by the
+  Mycological Society of America Education Committee.
+
+# ORIGINAL AUTHOR(S)
+# Replace the example author with the actual contributor.
+# Authors do not need GitHub accounts.
+# Add additional authors using the same structure.
+
+authors:
+  - given-names: "Jane"
+    family-names: "Smith"
+    affiliation: "Example University"
+    orcid: "https://orcid.org/0000-0002-1825-0097"
+
+# PUBLICATION INFORMATION
+version: "1.0.0"
+license: "CC-BY-4.0"
+
+# KEYWORDS
+keywords:
+  - lab exercise
+  - syllabus
+  - lesson slides
+  - K-12
+  - Undergraduate
+  - Graduate
+  - Community
