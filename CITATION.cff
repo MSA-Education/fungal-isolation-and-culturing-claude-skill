@@ -3,24 +3,18 @@ cff-version: 1.2.0
 message: "Please cite the original author(s) when using this educational resource."
 
 # RESOURCE INFORMATION
-title: "Introduction to Fungal Diversity"
+title: "Fungal culturing Claude skill"
 type: dataset
 
 abstract: >-
-  An educational resource developed for teaching fungal
-  diversity, biology, and ecology. Distributed by the
-  Mycological Society of America Education Committee.
-
-# ORIGINAL AUTHOR(S)
-# Replace the example author with the actual contributor.
-# Authors do not need GitHub accounts.
-# Add additional authors using the same structure.
+  An educational resource developed for integration with Claude. This skill can be imported into Claude or Claude Code to increase the AI's "knowledge" of all things pertaining to fungal isolation and culturing.
+  Distributed by the Mycological Society of America Education Committee.
 
 authors:
-  - given-names: "Jane"
-    family-names: "Smith"
-    affiliation: "Example University"
-    orcid: "https://orcid.org/0000-0002-1825-0097"
+  - given-names: "Geoffrey"
+    family-names: "Zahn"
+    affiliation: "William & Mary"
+    orcid: "https://orcid.org/0000-0002-8691-692X"
 
 # PUBLICATION INFORMATION
 version: "1.0.0"
@@ -28,10 +22,8 @@ license: "CC-BY-4.0"
 
 # KEYWORDS
 keywords:
-  - lab exercise
-  - syllabus
-  - lesson slides
-  - K-12
   - Undergraduate
   - Graduate
-  - Community
+  - AI
+  - Isolation
+  - Culturing
