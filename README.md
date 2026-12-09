@@ -42,13 +42,13 @@ This resource is designed for use with [Claude](https://claude.ai/) and Claude C
 
 1. At the top of this GitHub repository, click the green **Code** button.
 2. Select **Download ZIP**.
-3. Locate the downloaded file, usually named `fungal-isolation-and-culturing-claude-skill-main.zip`.
+3. Locate the downloaded file, usually named `fungal-isolation-and-culturing-claude-skill.zip`.
 4. Extract the ZIP file to a folder on your computer.
 
 The extracted folder will contain:
 
 ```text
-fungal-isolation-and-culturing-claude-skill-main/
+fungal-isolation-and-culturing-claude-skill/
 ├── README.md
 ├── CITATION.cff
 ├── LICENSE.md
