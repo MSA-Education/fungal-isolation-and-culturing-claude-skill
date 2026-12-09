@@ -4,6 +4,12 @@
 
 **Mycological Society of America | Education Committee**
 
+### **Cite as:**
+[![DOI](https://zenodo.org/badge/github/1490305355.svg)](https://doi.org/10.5281/zenodo.25022142)
+
+Zahn, G. (2026). Fungal Isolation and Culturing: An AI-Assisted Reference for Claude (Version v1.0.1) [Computer software]. Zenodo. https://doi.org/10.5281/ZENODO.25022142
+
+
 ## Overview
 
 Fungal Isolation and Culturing is a custom skill for [Claude](https://claude.ai/), an AI assistant developed by Anthropic. It provides specialized reference information on fungal isolation, culture media, cultivation methods, and long-term preservation.
